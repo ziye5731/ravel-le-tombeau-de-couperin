@@ -24,4 +24,4 @@ python3 fl-ob-cl-piano/build.py
 
 此命令会同时更新总谱 PDF、全曲 MIDI 和完整 MusicXML，并自动核对 MusicXML 和 MIDI 的音高及起音位置。MusicXML 从 LilyPond 编译后的声部结构生成，不依赖旧的钢琴 MusicXML；不同记谱软件中的排版及个别记号显示可能有所差异，演奏时请以 PDF 总谱为准。
 
-钢琴声部继承原稿尚未逐音精校的限制，详见 `../EDITORIAL.md`；MIDI 的印刷反复线尚未展开。管弦乐原谱注明小音符应在拍上演奏；当前 LilyPond 生成的 MIDI 将装饰音放在主音前，试听时请留意。原有 `output/prelude-22-29.musicxml` 仅是较早生成的节选，完整总谱请使用 `score.musicxml`。
+钢琴声部沿用尚待逐音校订的工作稿。MIDI 的印刷反复线尚未展开。管弦乐原谱注明小音符应在拍上演奏；当前 LilyPond 生成的 MIDI 将装饰音放在主音前，试听时请留意。原有 `output/prelude-22-29.musicxml` 仅是较早生成的节选，完整总谱请使用 `score.musicxml`。
