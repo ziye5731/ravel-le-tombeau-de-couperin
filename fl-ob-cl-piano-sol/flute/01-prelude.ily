@@ -1,34 +1,47 @@
 preludeFlute = {
-  % Durand orchestral score, p. 1. Original woodwind entries and rests.
+  % First section follows the revised MuseScore score.
   % m. 1–4
   \key g \major R2.*4 |
-  % m. 5–13
-  R2.*9 |
-  % Orchestral rehearsal 2. The violins take over the main figure.
-  % m. 14–21
-  R2.*8 |
-  % Orchestral rehearsal 3. First flute with English horn in the source.
+  % m. 5
+  a'4.\pp( b'4.) |
+  % m. 6
+  a'4.( b'4.) |
+  % m. 7
+  d''8.( g'8. fis'4.) |
+  % m. 8
+  d''8.( g'8. fis'4.) |
+  % m. 9
+  d''8.( g'4. fis'8.) |
+  % m. 10
+  dis'8-. r16 r8. dis'8-. r16 r8. |
+  % m. 11
+  dis'8-. r16 r8. dis'8-. r16 r8. |
+  % m. 12
+  dis'8-. r16 r8. dis'8-. r16 r8. |
+  % m. 13
+  dis'8-. r16 r8. dis'8-. r16 r8. |
+  % m. 14–17
+  R2.*4 |
+  % m. 18
+  e''16\p( d'' e'' c'' d'' e'') b''( e'') b'' a''( dis''!) a'' |
+  % m. 19
+  d''16( c'' d'' bes' c'' d'') g''( cis''!) g'' fis''( c''!) fis'' |
+  % m. 20
+  bes'16\<( a' bes' g' a' bes') c''( ees'' d'' c'' d'' bes') |
+  % m. 21
+  a'16( bes' g' a' bes' c'') a'( g' e' d' c' d') |
   % m. 22
-  \grace { e'32->[ \=9( d'32] } e'4. \=9)\mp fis'8\<( a' d'') |
-  % m. 23
-  \grace { e'32->[ \=9( d'32] } e'4. \=9) \grace { fis'32->[ \=9( e'32] } fis'4. \=9) |
-  % m. 24
-  \grace { b'32->[ \=9( a'32] } b'4. \=9)\mf cis''8\<( e'' a'') |
-  % m. 25
-  \grace { b'32->[ \=9( a'32] } b'4. \=9) \grace { cis''32->[ \=9( b'32] } cis''4. \=9) |
-  % m. 26
-  R2. |
-  % m. 27
-  \grace { fis'''32->[ \=9( e'''32] } fis'''4. \=9)\f\< \grace { fis'''32->[ \=9( g'''32] } fis'''4. \=9) |
-  % m. 28
-  \grace { fis'''32->[ \=9( a'''32] } fis'''2. \=9)\ff~ |
-  % m. 29
-  fis'''16 r8 r8. r4. |
-  % Orchestral rehearsal 4. Oboe returns to the opening figure.
-  % m. 30
-  R2. |
-  % m. 31–33
+  e'16\! r16 r16 r8. r4. |
+  % m. 23–25
   R2.*3 |
+  % m. 26
+  \grace { fis''32->[ \=9( e''32] } fis''4.\f \=9) \grace { fis''32->[ \=9( e''32] } fis''4. \=9) |
+  % m. 27
+  \grace { fis'''32->[ \=9( e'''32] } fis'''4. \=9) \grace { fis'''32->[ \=9( g'''32] } fis'''4. \=9) |
+  % m. 28
+  \grace { fis'''32->[ \=9( a'''32] } fis'''2.\ff \=9) |
+  % m. 29–33
+  R2.*5 |
   % m. 34
   a'16\sf( g' d' e' g' b') a'( g' d' e' g' b') |
   % m. 35
@@ -43,9 +56,19 @@ preludeFlute = {
   d'8.-- r8. d'8.-- r8. |
   % m. 40
   R2. |
-  % Orchestral rehearsal 5. Clarinet solo, then oboe.
-  % m. 41–48
-  R2.*8 |
+  % Orchestral rehearsal 5. Ravel's muted trumpet answers the oboe.
+  % m. 41–43
+  R2.*3 |
+  % m. 44
+  g'4.\pp( f'4.) |
+  % m. 45
+  g'4.( f'4.) |
+  % m. 46
+  g'4.( f'4. |
+  % m. 47
+  fis'16) r16 r16 r8. r4. |
+  % m. 48
+  R2. |
   % m. 49–52
   R2.*4 |
   % Muted trumpet in the orchestral score, p. 8.
@@ -102,12 +125,14 @@ preludeFlute = {
   fis''16-.)\! r16 r16 r8. r4. |
   % m. 92
   R2. |
-  % m. 93–95
-  R2.*3 |
+  % m. 93–94
+  R2.*2 |
+  % m. 95. Coda after Mason Jones.
+  r4. d''16\mf\<( [ e'' g'' a'' b'' d'''] ) |
   % m. 96
-  \repeat tremolo 12 { e'''32->\f\>\=5( g'''32 } |
+  \repeat tremolo 12 { e'''32->\f\=5( fis'''32 } |
   % m. 97
-  e'''16\=5)\! r16 r16 r8. r4. |
+  \repeat tremolo 12 { e'''32\> fis'''32 } |
   % m. 98
-  R2. |
+  e'''8.\fermata\=5)\! r8. r4. |
 }

@@ -1,66 +1,49 @@
 preludeClarinet = {
-  % Durand orchestral score, p. 1. Original woodwind entries and rests.
-  % m. 1
-  \key g \major e'8.--\pp r8. e'8.-- r8. |
-  % m. 2
-  d'16( c' g a c' e') d'( c' g a c' e') |
-  % m. 3
-  e'8.-- r8. e'8.-- r8. |
-  % m. 4
-  d'16( c' g a c' e') d'( c' g a c' e') |
+  % First section follows the revised MuseScore score at concert pitch.
+  % m. 1–4
+  \key g \major R2.*4 |
   % m. 5
-  g'16-. r16 r16 r8. b'4.\pp( |
+  g'4.\pp( fis'4.) |
   % m. 6
-  a'4. b'4.) |
+  g'4.( fis'4.) |
   % m. 7
-  d''8.\mp\>( g'8.) fis'8\! r16 r8. |
+  d''8.( g'8. fis'4.) |
   % m. 8
-  d''8.\mp\>( g'8.) fis'8\! r16 r8. |
+  d''8.( g'8. fis'4.) |
   % m. 9
-  d''8.\>( g'4. fis'8.~\! |
+  e'4. d'8. cis'8. |
   % m. 10
-  fis'16) r8 r8. b16\p( a e fis a cis'!) |
+  \grace { fis'32->[ \=9( g'32] } fis'16 [e'16 fis'16~ fis'8.] \=9) \grace { fis'32->[ \=9( g'32] } fis'16 [e'16 fis'16~ fis'8.] \=9) |
   % m. 11
-  b8.-- r8. b8.-- r8. |
+  b8-. r16 r8. b8-. r16 r8. |
   % m. 12
-  b16( a e fis a cis'!) b( a e fis a cis'!) |
+  \grace { fis'32->[ \=9( g'32] } fis'16 [e'16 fis'16~ fis'8.] \=9) \grace { fis'32->[ \=9( g'32] } fis'16 [e'16 fis'16~ fis'8.] \=9) |
   % m. 13
-  b8.-- r8. b8.-- r8. |
-  % Orchestral rehearsal 2. The violins take over the main figure.
-  % m. 14–19
-  R2.*6 |
-  % m. 20
-  bes'16\pp( a' bes' g' a' bes' c'' ees'' d'' c'' d'' bes') |
-  % m. 21
-  a'16( bes' g' a' bes' c'' a' g' e' d' c' d') |
-  % Orchestral rehearsal 3. First flute with English horn in the source.
-  % m. 22
-  e'4.\mp( fis'4.) |
-  % m. 23
-  e'4.( fis'4.) |
+  b8-. r16 r8. b8-. r16 r8. |
+  % m. 14
+  fis'16\pp( e' fis' d' e' fis') cis''( fis') cis'' b'( eis') b' |
+  % m. 15
+  e'16( d' e' c' d' e') a'( dis') a' g'( d'!) g' |
+  % m. 16
+  c'16( b c' a b c') d'( f'! e' d' e' c') |
+  % m. 17
+  b16\<( c' a b c' d') c'( d' e' g' a' c'' |
+  % m. 18
+  e''16)\! r16 r16 r8. r4. |
+  % m. 19–23
+  R2.*5 |
   % m. 24
-  \transpose c a, { r4. bes'16( a' g' fis' e' d') } |
+  \grace { b'32--[ \=9( a'32] } b'4.\mf \=9) cis''8( e'' a'') |
   % m. 25
-  \transpose c a, { d'16-. r8 r8. d'16( fis' a' e' a' bes') } |
+  \grace { b'32--[ \=9( a'32] } b'4. \=9) \grace { cis''32--[ \=9( b'32] } cis''4. \=9) |
   % m. 26
-  \transpose c a, { f'16-.\f r8 r8. e'16( g' bes' c'' d'' f'') } |
+  \grace { fis''32->[ \=9( e''32] } fis''4.\f \=9) \grace { fis''32->[ \=9( e''32] } fis''4. \=9) |
   % m. 27
-  \transpose c a, { a''16-. r8 r8. d'16( f' a' c'' d'' e'') } |
+  \grace { fis''32->[ \=9( e''32] } fis''4. \=9) \grace { fis''32->[ \=9( g''32] } fis''4. \=9) |
   % m. 28
-  \transpose c a, { a''16-.\ff r8 r8. a''16( bes'' d''' f''' d''' bes'') } |
-  % m. 29
-  \transpose c a, { a''16\> r8 r8. d''16( f'' c'' bes' g' a'\!) } |
-  % Orchestral rehearsal 4. Oboe returns to the opening figure.
-  % m. 30
-  d'8.--\p r8. d'8.-- r8. |
-  % m. 31
-  d'16( c' g a c' e') d'( c' g a c' e') |
-  % m. 32
-  d'8.-- r8. d'8.-- r8. |
-  % m. 33
-  d'16( c' g a c' e') d'( c' g a c' e') |
-  % m. 34–36
-  R2.*3 |
+  \grace { fis''32->[ \=9( a''32] } fis''2.\ff \=9) |
+  % m. 29–36
+  R2.*8 |
   % m. 37–40
   R2.*4 |
   % Orchestral rehearsal 5. Clarinet solo, then oboe.
@@ -131,23 +114,25 @@ preludeClarinet = {
   % m. 74
   R2. |
   % m. 75
-  \transpose c a, { d''4.--\mf e''!4.--\< } |
+  \transpose c a, { d''4.--\mf e''!4.-- } |
+  % The piano carries the arpeggios. Keep the lower harmonic motion audible.
   % m. 76
-  \transpose c a, { f'16( [ a' c'' d'' f'' g'' ] a''8) r16 r8. } |
+  d'4.\mp( c'4.) |
   % m. 77
-  \transpose c a, { d'16( [ fis' a' d'' e''! fis'' ] a''8) r16 r8. } |
+  b4.( a4) r8 |
   % m. 78
-  \transpose c a, { bes16( [ d' f'! bes' c'' d'' ] d''8) r16 r8. } |
+  g4.\<( f4.) |
   % m. 79
-  \transpose c a, { g16( [ b! d' g' b'! d'' ] d''8) r16 r8. } |
+  e4.( d4) r8 |
+  % Rehearsal 10. The horn line supports the upper runs.
   % m. 80
-  \transpose c a, { e'4.\ff c'16( [ e' g' bes' d'' f'' ] } |
+  cis'4.\f e'4.~ |
   % m. 81
-  \transpose c a, { bes''4.) c''16( [ ees'' g'' bes'' d''' f''' ] } |
+  e'2.~ |
   % m. 82
-  \transpose c a, { a'''4.) f'''16\>( [ g''' ees''' d''' ees''' c''' ] } |
+  e'4.( c''4.\>~ |
   % m. 83
-  \transpose c a, { bes''16\!) r16 r16 r8. r4. } |
+  c''4.)\! r4. |
   % m. 84
   R2. |
   % m. 85
@@ -163,6 +148,14 @@ preludeClarinet = {
   \transpose c a, { bes''16\! r8 r8. g'16\>( f' c' d' c' f } |
   % m. 92
   \transpose c a, { g16\!) r8 r8. r4. } |
-  % m. 93–98
-  R2.*6 |
+  % m. 93–94
+  R2.*2 |
+  % m. 95. Coda after Mason Jones.
+  r4. e'16\mf\<( [ g' a' b' d'' e''] ) |
+  % m. 96
+  \repeat tremolo 12 { g''32->\f\=5( b''32 } |
+  % m. 97
+  \repeat tremolo 12 { g''32\> b''32 } |
+  % m. 98
+  g''8.\fermata\=5)\! r8. r4. |
 }

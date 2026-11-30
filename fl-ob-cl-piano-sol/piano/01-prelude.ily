@@ -1,6 +1,6 @@
 preludeGlobal = {
   % m. 1–4
-  \time 12/16 \tempo "Vif" 4. = 92 s2.*4 |
+  \time 12/16 \set Timing.beatStructure = #'(6 6) \tempo "Vif" 4. = 92 s2.*4 |
   % m. 5–13
   \mark \markup \box "1" \bar ".|:" s2.*9 |
   % m. 14–21
@@ -35,71 +35,71 @@ preludeGlobal = {
 
 preludeVoiceOne = {
   % m. 1
-  s2. |
+  e'8-. r16 r8. e'8-. r16 r8. |
   % m. 2
-  s2. |
+  R2. |
   % m. 3
-  s2. |
+  e'8-. r16 r8. e'8-. r16 r8. |
   % m. 4
-  s2. |
+  R2. |
   % m. 5
-  s2. |
+  R2. |
   % m. 6
-  s2. |
+  R2. |
   % m. 7
-  s2. |
+  R2. |
   % m. 8
-  s2. |
+  R2. |
   % m. 9
-  s2. |
+  R2. |
   % m. 10
-  s2. |
+  R2. |
   % m. 11
-  s2. |
+  dis'!16 r16 r8 r8 dis'16 r16 r8 r8 |
   % m. 12
-  s2. |
+  R2. |
   % m. 13
-  s2. |
+  dis'!16 r16 r8 r8 dis'16 r16 r8 r8 |
   % m. 14
-  \change Staff = "upper" s16 e'16[ fis' r16 e' fis'] cis''16[ fis' cis'' b' eis' b'] |
+  R2. |
   % m. 15
-  \stemUp e'16 ^\=2( [ \stemUp d'16 \stemUp e'16 \change Staff = "lower" \stemUp c'16 \change Staff = "upper" \stemUp d'16 \stemUp e'16 ] \stemUp a'16 [ \stemUp dis'!16 \stemUp a'16 \stemUp g'16 \stemUp d'!16 \stemUp g'16 \=2) ] |
+  R2. |
   % m. 16
-  \stemUp c'16 ^\=1( [ \stemUp b16 \stemUp c'16 \change Staff = "lower" \stemUp a16 \change Staff = "upper" \stemUp b16 \stemUp c'16 ] \stemUp d'16 [ \stemUp f'!16 \stemUp e'16 \stemUp d'16 \stemUp e'16 \stemUp c'16 ] |
+  R2. |
   % m. 17
-  \stemUp b16 [ \stemUp c'16 \stemUp a16 \stemUp b16 \stemUp c'16 \stemUp d'16 ] \stemUp c'16 [ \stemUp d'16 \stemUp e'16 \stemUp g'16 \stemUp a'16 \stemUp c''16 \=1) ] |
+  R2. |
   % m. 18
-  \stemDown e''16 ^\=1( [ \stemDown d''16 \stemDown e''16 \change Staff = "lower" \stemUp c''16 \change Staff = "upper" \stemDown d''16 \stemDown e''16 ] \stemDown b''16 [ \stemDown e''16 \stemDown b''16 \stemDown a''16 \stemDown dis''!16 \stemDown a''16 \=1) ] |
+  R2. |
   % m. 19
-  \stemDown d''16 ^\=2( [ \stemDown c''16 \stemDown d''16 \change Staff = "lower" \stemUp bes'!16 \change Staff = "upper" \stemDown c''16 \stemDown d''16 ] \stemDown g''16 [ \stemDown cis''!16 \stemDown g''16 \stemDown fis''16 \stemDown c''!16 \stemDown fis''16 \=2) ] |
+  R2. |
   % m. 20
-  \stemDown bes'!16 ^\=1( [ \stemDown a'!16 \stemDown bes'16 \change Staff = "lower" \stemUp g'16 \change Staff = "upper" \stemDown a'16 \stemDown bes'16 ] \stemDown c''16 [ \stemDown ees''!16 \stemDown d''16 \stemDown c''16 \stemDown d''16 \stemDown bes'16 ] |
+  R2. |
   % m. 21
-  \stemUp a'16 [ \stemUp bes'!16 \stemUp g'16 \stemUp a'16 \stemUp bes'16 \stemUp c''16 ] \stemUp a'16 [ \stemUp g'16 \stemUp e'16 \stemUp d'16 \stemUp c'16 \stemUp d'16 \=1) ] |
+  R2. |
   % m. 22
-  s2. |
+  R2. |
   % m. 23
-  s2. |
+  R2. |
   % m. 24
-  s2. |
+  R2. |
   % m. 25
-  s2. |
+  R2. |
   % m. 26
-  s2. |
+  R2. |
   % m. 27
-  s2. |
+  R2. |
   % m. 28
-  s4. s4. |
+  r4. fis''16[ g'' b'' d''' b'' g''] |
   % m. 29
-  \change Staff = "upper" s8. s16 e''16[ b'] b'16[ d'' a' g' e' fis'] |
+  fis''16[ g'' e'' d'' e'' b'] b'16[ d'' a' g' e' fis'] |
   % m. 30
   s2. |
   % m. 31
-  s2. |
+  R2. |
   % m. 32
   s2. |
   % m. 33
-  s2. |
+  R2. |
   % m. 34
   s2. |
   % m. 35
@@ -139,15 +139,15 @@ preludeVoiceOne = {
   % m. 52
   \grace { \stemUp <e' a e'>32 ^\=1( [ \stemUp fis'32 ] } \stemUp e'16 \=1) ^\=1( [ \stemUp d'16 \stemUp e'16~ \stemUp e'8. \=1) ] \grace { \stemUp <e' a e'>32 ^\=1( [ \stemUp fis'32 ] } \stemUp e'16 \=1) ^\=1( [ \stemUp d'16 \stemUp e'16~ \stemUp e'8. \=1) ] |
   % m. 53
-  s2. |
+  r16 \stemUp fis'!16[ e'16 d'16] s16*5 d'16[ e'16 a'16] |
   % m. 54
-  s2. |
+  r16 \stemUp fis'16[ e'16 d'16] s16*5 d'16[ e'16 a'16] |
   % m. 55
   \stemUp e'4. \stemUp ees'4. |
   % m. 56
-  \grace { \stemUp aes'!32 _\=1( [ \stemUp g'32 ] } \stemUp aes'4. \=1) ^\=1( \stemUp c'8 [ \stemUp f'!8 \stemUp bes'!8 \=1) ] |
+  s16 \stemUp e'16[ \stemUp b!16 \stemUp d'16] s16*5 \stemUp c'16[ \stemUp d'16 \stemUp g'16] |
   % m. 57
-  \grace { \stemUp aes'!32 _\=1( [ \stemUp g'32 ] } \stemUp aes'4. \=1) ^\=1( \stemUp c'8 [ \stemUp f'!8 \stemUp bes'!8 \=1) ] |
+  s16 \stemUp e'16[ \stemUp b!16 \stemUp d'16] s16*5 \stemUp c'16[ \stemUp d'16 \stemUp g'16] |
   % m. 58
   \stemUp d'4. \stemUp des'4. |
   % m. 59
@@ -225,80 +225,80 @@ preludeVoiceOne = {
   % m. 95
   s1*3/8 s1*3/8 |
   % m. 96
-  \repeat tremolo 12 { e'''32\f g'''32 } |
+  \repeat tremolo 12 { e'32->\f\=5( g'32 } |
   % m. 97
-  \repeat tremolo 12 { e'''32\fermata\> g'''32 } |
+  \repeat tremolo 12 { e'32\> g'32 } |
   % m. 98
-  e'''16\! r16 r16 r8. r4. |
+  e'8.\fermata\=5)\! r8. r4. |
 }
 
 preludeVoiceTwo = {
   % m. 1
-  s1*3/4 |
+  s2. |
   % m. 2
-  s1*3/4 |
+  s2. |
   % m. 3
-  s1*3/4 |
+  s2. |
   % m. 4
-  s1*3/4 |
+  s2. |
   % m. 5
-  s1*3/4 |
+  s2. |
   % m. 6
-  s1*3/4 |
+  s2. |
   % m. 7
-  s1*3/4 |
+  s2. |
   % m. 8
-  s1*3/4 |
+  s2. |
   % m. 9
-  s1*3/4 |
+  s2. |
   % m. 10
-  s1*1/16 s1*1/16 s1*1/16 s1*3/16 s1*1/16 s1*1/16 s1*1/16 s1*3/16 |
+  s2. |
   % m. 11
-  s1*3/4 |
+  s2. |
   % m. 12
-  s1*1/16 s1*1/16 s1*1/16 s1*3/16 s1*1/16 s1*1/16 s1*1/16 s1*3/16 |
+  s2. |
   % m. 13
-  s1*3/4 |
+  s2. |
   % m. 14
-  s1*3/4 |
+  s2. |
   % m. 15
-  s1*3/4 |
+  s2. |
   % m. 16
-  s1*3/4 |
+  s2. |
   % m. 17
-  s1*3/4 |
+  s2. |
   % m. 18
-  s1*3/4 |
+  s2. |
   % m. 19
-  s1*3/4 |
+  s2. |
   % m. 20
-  s1*3/4 |
+  s2. |
   % m. 21
-  s1*3/4 |
+  s2. |
   % m. 22
-  s1*1/32 s1*1/32 s1*1/8 s1*3/16 s1*3/8 |
+  s2. |
   % m. 23
-  s1*1/32 s1*1/32 s1*1/8 s1*3/16 s1*1/32 s1*1/32 s1*1/8 s1*3/16 |
+  s2. |
   % m. 24
-  s1*1/32 s1*1/32 s1*1/8 s1*3/16 s1*3/8 |
+  s2. |
   % m. 25
-  s1*1/32 s1*1/32 s1*1/8 s1*3/16 s1*1/32 s1*1/32 s1*1/8 s1*3/16 |
+  s2. |
   % m. 26
-  s1*1/32 s1*1/32 s1*1/8 s1*3/16 s1*1/32 s1*1/32 s1*1/8 s1*3/16 |
+  s2. |
   % m. 27
-  s1*1/32 s1*1/32 s1*1/8 s1*3/16 s1*1/32 s1*1/32 s1*1/8 s1*3/16 |
+  s2. |
   % m. 28
-  s1*1/32 s1*1/32 s1*1/8 s1*3/16 s1*3/8 |
+  s2. |
   % m. 29
-  s1*3/4 |
+  s2. |
   % m. 30
-  \stemDown b8 _\=1( -. r16 \=1) r8. r4. |
+  \stemUp <d' a'>8 r16 r8. d'8 r16 r8. |
   % m. 31
-  s1*3/4 |
+  s2. |
   % m. 32
-  \stemDown b8 _\=1( -. r16 \=1) r8. r4. |
+  \stemUp d'8 r16 r8. d'8 r16 r8. |
   % m. 33
-  s1*3/4 |
+  s2. |
   % m. 34
   s1*3/4 |
   % m. 35
@@ -342,17 +342,17 @@ preludeVoiceTwo = {
   % m. 54
   s1*1/32 s1*1/32 s1*1/8 s1*3/16 s1*3/8 |
   % m. 55
-  \grace { \stemDown <aes aes! e'!>32 _\=1( [ \stemDown bes!32 ] } \stemDown aes16 \=1) _\=1( [ \stemDown g16 \stemDown aes16 \change Staff = "lower" \stemUp e!16 \stemUp c16 \stemUp f,!16 \=1) ] \change Staff = "upper" \grace { \stemDown <aes aes ees'!>32 _\=1( [ \stemDown bes32 ] } \stemDown aes16 \=1) _\=1( [ \stemDown g16 \stemDown aes16 \change Staff = "lower" \stemUp ees!16 \stemUp c16 \stemUp f,16 \=1) ] |
+  \grace { \stemDown <aes aes! e'!>32 _\=1( [ \stemDown bes!32 ] } \stemDown aes16 \=1) _\=1( [ \stemDown g16 \stemDown aes16 \stemDown e!16 \change Staff = "lower" \stemUp c16 \stemUp f,!16 \=1) ] \change Staff = "upper" \grace { \stemDown <aes aes ees'!>32 _\=1( [ \stemDown bes32 ] } \stemDown aes16 \=1) _\=1( [ \stemDown g16 \stemDown aes16 \stemDown ees!16 \change Staff = "lower" \stemUp c16 \stemUp f,16 \=1) ] |
   % m. 56
   \change Staff = "upper" s1*1/32 s1*1/32 s1*1/8 s1*3/16 s1*3/8 |
   % m. 57
   s1*1/32 s1*1/32 s1*1/8 s1*3/16 s1*3/8 |
   % m. 58
-  \grace { \stemDown <ges! ges! d'>32 _\=1( [ \stemDown aes!32 ] } \stemDown ges16 \=1) _\=1( [ \stemDown f!16 \stemDown ges16 \change Staff = "lower" \stemUp d16 \stemUp bes,!16 \stemUp ees,!16 \=1) ] \change Staff = "upper" \grace { \stemDown <ges ges des'!>32 _\=1( [ \stemDown aes32 ] } \stemDown ges16 \=1) _\=1( [ \stemDown f16 \stemDown ges16 \change Staff = "lower" \stemUp des!16 \stemUp bes,16 \stemUp ees,16 \=1) ] |
+  \grace { \stemDown <ges! ges! d'>32 _\=1( [ \stemDown aes!32 ] } \stemDown ges16 \=1) _\=1( [ \stemDown f!16 \stemDown ges16 \stemDown d16 \change Staff = "lower" \stemUp bes,!16 \stemUp ees,!16 \=1) ] \change Staff = "upper" \grace { \stemDown <ges ges des'!>32 _\=1( [ \stemDown aes32 ] } \stemDown ges16 \=1) _\=1( [ \stemDown f16 \stemDown ges16 \stemDown des!16 \change Staff = "lower" \stemUp bes,16 \stemUp ees,16 \=1) ] |
   % m. 59
-  \change Staff = "upper" \stemDown dis!16 [ \stemDown cis!16 \stemDown dis16 ] s1*3/16 s1*3/8 |
+  \change Staff = "upper" \grace { \stemDown dis!32 [ \stemDown ais!32 ] } \stemDown dis!16 [ \stemDown cis!16 \stemDown dis16 ] s1*3/16 s1*3/8 |
   % m. 60
-  \stemDown dis'!16 [ \stemDown cis'!16 \stemDown dis'16 ] s1*3/16 s1*3/16 s1*3/16 |
+  \grace { \stemDown dis'!32 [ \stemDown ais'!32 ] } \stemDown dis'!16 [ \stemDown cis'!16 \stemDown dis'16 ] s1*3/16 s1*3/16 s1*3/16 |
   % m. 61
   s1*3/4 |
   % m. 62
@@ -424,7 +424,7 @@ preludeVoiceTwo = {
   % m. 95
   s1*3/4 |
   % m. 96
-  s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 |
+  s2. |
   % m. 97
   s1*3/4 |
   % m. 98
@@ -549,9 +549,9 @@ preludeVoiceThree = {
   % m. 58
   s1*3/4 |
   % m. 59
-  \grace { \stemDown dis!32 [ \stemDown ais!32 ] } s1*1/16 s1*1/8 s1*3/16 s1*3/8 |
+  s2. |
   % m. 60
-  \grace { \stemDown dis'!32 [ \stemDown ais'!32 ] } s1*1/16 s1*1/8 s1*3/16 s1*3/8 |
+  s2. |
   % m. 61
   s1*3/4 |
   % m. 62
@@ -831,31 +831,31 @@ preludeVoiceFour = {
 
 preludeVoiceFive = {
   % m. 1
-  e'4-. r8 e'4-. r8 |
+  R2. |
   % m. 2
-  <d' a'>4-. r8 <d' a'>4-. r8 |
+  d'16( [ c' g a c' e') ] d'( [ c' g a c' e') ] |
   % m. 3
-  e'4-. r8 e'4-. r8 |
+  R2. |
   % m. 4
-  <d' a'>4-. r8 <d' a'>4-. r8 |
+  d'16( [ c' g a c' e') ] d'( [ c' g a c' e') ] |
   % m. 5
-  s2. |
+  a'4. b'4. |
   % m. 6
-  s2. |
+  a'4. b'4. |
   % m. 7
-  s2. |
+  d''8.( g'8. fis'4.) |
   % m. 8
-  s2. |
+  d''8.( g'8. fis'4.) |
   % m. 9
-  s2. |
+  d''8.( g'4. fis'8.) |
   % m. 10
-  <b dis' fis'>4-. r8 <b dis' fis'>4-. r8 |
+  b16( [ a e fis a cis'!) ] b( [ a e fis a cis') ] |
   % m. 11
-  b4-. r8 b4-. r8 |
+  b8-. r16 r8. b8-. r16 r8. |
   % m. 12
-  <b dis' fis'>4-. r8 <b dis' fis'>4-. r8 |
+  b16( [ a e fis a cis'!) ] b( [ a e fis a cis') ] |
   % m. 13
-  b4-. r8 b4-. r8 |
+  b8-. r16 r8. b8-. r16 r8. |
   % m. 14
   \stemUp dis'!8. \stemUp d'!4. \stemUp cis'!8. |
   % m. 15
@@ -885,17 +885,17 @@ preludeVoiceFive = {
   % m. 27
   \stemUp d'16 [ \stemUp fis'16 \stemUp a'16 \stemUp b'16 \stemUp d''16 \stemUp e''16 ] \stemUp c'16 [ \stemUp e'16 \stemUp g'16 \stemUp a'16 \stemUp c''16 \stemUp e''16 ] |
   % m. 28
-  \stemUp e16 [ \stemUp b16 \stemUp d'16 \change Staff = "upper" \stemDown g'16 \stemDown b'16 \stemDown d''16 ] \change Staff = "lower" s1*3/8 |
+  \stemUp e16[ b d' \change Staff = "upper" \stemDown g' b' d''] \change Staff = "lower" r4. |
   % m. 29
   \stemUp b'8.~ _\=1( [ \stemUp <e' b'>8. ] \stemUp <a e'>8. [ \stemUp <d c'>8. \=1) ] |
   % m. 30
   \stemUp g,2. |
   % m. 31
-  <d' a'>4-. r8 <d' a'>4-. r8 |
+  d'16( [ c' g a c' e') ] d'( [ c' g a c' e') ] |
   % m. 32
-  \stemUp g,2. |
+  R2. |
   % m. 33
-  <d' a'>4-. r8 <d' a'>4-. r8 |
+  d'16( [ c' g a c' e') ] d'( [ c' g a c' e') ] |
   % m. 34
   \stemUp d'8 ^\=1( -. r16 \=1) r8. r4. |
   % m. 35
@@ -911,19 +911,19 @@ preludeVoiceFive = {
   % m. 40
   \stemDown f,!8 _\=1( -. r16 \=1) r8. \stemDown f,8 _\=1( -. r16 \=1) r8. |
   % m. 41
-  \change Staff = "upper" s1*1/16 \stemDown a'16 \stemDown d'16 \change Staff = "lower" \stemUp e'16 \stemUp c'16 \stemUp a16 ] \stemUp f!16 [ \stemUp g16 \stemUp b16 \stemUp d'16 \stemUp e'16 \stemUp g'16 ] |
+  \change Staff = "upper" s1*1/16 \stemDown a'16 [ \stemDown d'16 \change Staff = "lower" \stemUp e'16 \stemUp c'16 \stemUp a16 ] \stemUp f!16 [ \stemUp g16 \stemUp b16 \stemUp d'16 \stemUp e'16 \stemUp g'16 ] |
   % m. 42
-  \change Staff = "upper" s1*1/16 \stemDown a'16 \stemDown d'16 \change Staff = "lower" \stemUp e'16 \stemUp c'16 \stemUp a16 ] \stemUp f!16 [ \stemUp g16 \stemUp b16 \stemUp d'16 \stemUp e'16 \stemUp g'16 ] |
+  \change Staff = "upper" s1*1/16 \stemDown a'16 [ \stemDown d'16 \change Staff = "lower" \stemUp e'16 \stemUp c'16 \stemUp a16 ] \stemUp f!16 [ \stemUp g16 \stemUp b16 \stemUp d'16 \stemUp e'16 \stemUp g'16 ] |
   % m. 43
-  \change Staff = "upper" s1*1/16 \stemDown a'16 \stemDown d'16 \change Staff = "lower" \stemUp e'16 \stemUp c'16 \stemUp a16 ] \stemUp f!16 [ \stemUp g16 \stemUp b16 \stemUp d'16 \stemUp e'16 \stemUp g'16 ] |
+  \change Staff = "upper" s1*1/16 \stemDown a'16 [ \stemDown d'16 \change Staff = "lower" \stemUp e'16 \stemUp c'16 \stemUp a16 ] \stemUp f!16 [ \stemUp g16 \stemUp b16 \stemUp d'16 \stemUp e'16 \stemUp g'16 ] |
   % m. 44
-  \change Staff = "upper" s1*1/16 \stemDown g'16 \stemDown c'16 \change Staff = "lower" \stemUp d'16 \stemUp bes!16 \stemUp g16 ] \stemUp ees!16 [ \stemUp f!16 \stemUp a16 \stemUp c'16 \stemUp d'16 \stemUp f'!16 ] |
+  \change Staff = "upper" s1*1/16 \stemDown g'16 [ \stemDown c'16 \change Staff = "lower" \stemUp d'16 \stemUp bes!16 \stemUp g16 ] \stemUp ees!16 [ \stemUp f!16 \stemUp a16 \stemUp c'16 \stemUp d'16 \stemUp f'!16 ] |
   % m. 45
-  \change Staff = "upper" s1*1/16 \stemDown g'16 \stemDown c'16 \change Staff = "lower" \stemUp d'16 \stemUp bes!16 \stemUp g16 ] \stemUp ees!16 [ \stemUp f!16 \stemUp a16 \stemUp c'16 \stemUp d'16 \stemUp f'!16 ] |
+  \change Staff = "upper" s1*1/16 \stemDown g'16 [ \stemDown c'16 \change Staff = "lower" \stemUp d'16 \stemUp bes!16 \stemUp g16 ] \stemUp ees!16 [ \stemUp f!16 \stemUp a16 \stemUp c'16 \stemUp d'16 \stemUp f'!16 ] |
   % m. 46
-  \change Staff = "upper" s1*1/16 \stemDown g'16 \stemDown c'16 \change Staff = "lower" \stemUp d'16 \stemUp bes!16 \stemUp g16 ] \stemUp ees!16 [ \stemUp f!16 \stemUp a16 \stemUp c'16 \stemUp d'16 \stemUp f'!16 ] |
+  \change Staff = "upper" s1*1/16 \stemDown g'16 [ \stemDown c'16 \change Staff = "lower" \stemUp d'16 \stemUp bes!16 \stemUp g16 ] \stemUp ees!16 [ \stemUp f!16 \stemUp a16 \stemUp c'16 \stemUp d'16 \stemUp f'!16 ] |
   % m. 47
-  \change Staff = "upper" s1*1/16 \stemDown fis'!16 \stemDown d'16 \change Staff = "lower" \stemUp b!16 \stemUp a16 \stemUp fis!16 ] s1*3/16 s1*3/16 |
+  \change Staff = "upper" s1*1/16 \stemDown fis'!16 [ \stemDown d'16 \change Staff = "lower" \stemUp b!16 \stemUp a16 \stemUp fis!16 ] s1*3/16 s1*3/16 |
   % m. 48
   \stemDown a8 ^\=1( -. r16 \=1) r8. r4. |
   % m. 49
@@ -935,21 +935,21 @@ preludeVoiceFive = {
   % m. 52
   \stemDown c,!8 _\=1( -. r16 \=1) r8. \stemDown c,8 _\=1( -. r16 \=1) r8. |
   % m. 53
-  \change Staff = "upper" \stemDown r16 fis'!16[ e'16 d'16 \change Staff = "lower" \stemUp bes!16 fis16] c16[ g16 bes16 \change Staff = "upper" \stemDown d'16 e'16 a'16] \change Staff = "lower" |
+  \change Staff = "lower" s4 \stemUp bes!16[ fis16] c16[ g16 bes16] s8. |
   % m. 54
-  \change Staff = "upper" \stemDown r16 fis'16[ e'16 d'16 \change Staff = "lower" \stemUp bes!16 fis16] c16[ g16 bes16 \change Staff = "upper" \stemDown d'16 e'16 a'16] \change Staff = "lower" |
+  \change Staff = "lower" s4 \stemUp bes!16[ fis16] c16[ g16 bes16] s8. |
   % m. 55
   s1*3/4 |
   % m. 56
-  \autoBeamOff \change Staff = "upper" s1*1/16 \stemDown e'16 \stemDown b!16 \change Staff = "lower" \stemUp d'16 \stemUp aes!16 \stemUp f!16  \stemDown bes,!16  \stemDown f16 \stemDown aes!16 \stemUp c'16 \stemUp d'16 \stemUp g'16  \autoBeamOn |
+  \change Staff = "lower" s4 \stemUp aes!16[ \stemUp f!16] \stemUp bes,!16[ \stemUp f16 \stemUp aes!16] s8. |
   % m. 57
-  \autoBeamOff \change Staff = "upper" s1*1/16 \stemDown e'16 \stemDown b!16 \change Staff = "lower" \stemUp d'16 \stemUp aes!16 \stemUp f!16  \stemDown bes,!16  \stemDown f16 \stemDown aes!16 \stemUp c'16 \stemUp d'16 \stemUp g'16  \autoBeamOn |
+  \change Staff = "lower" s4 \stemUp aes!16[ \stemUp f!16] \stemUp bes,!16[ \stemUp f16 \stemUp aes!16] s8. |
   % m. 58
   s1*3/4 |
   % m. 59
   \stemUp gis,,!16 _\=1( [ \stemUp dis,!16 \stemUp fis,16 \stemUp b,16 \change Staff = "upper" \stemDown d16 \stemDown fis16 \=1) ] \change Staff = "lower" \stemUp dis,16 _\=1( [ \stemUp b,16 \stemUp fis16 \change Staff = "upper" \stemDown gis!16 \stemDown b16 \stemDown cis'!16 \=1) ] |
   % m. 60
-  \autoBeamOff \change Staff = "lower" \stemUp gis,!16 _\=1(  \stemUp dis!16 \stemUp fis16 \stemUp b16 \change Staff = "upper" \stemDown d'16 \stemDown fis'16 \=1)  \change Staff = "lower" \stemUp dis16 _\=1(  \stemUp b16 \stemUp fis'16 \change Staff = "upper" \stemDown gis'!16 \stemDown b'16 \stemDown cis''!16 \=1)  \autoBeamOn |
+  \change Staff = "lower" \stemUp gis,!16 _\=1( [ \stemUp dis!16 \stemUp fis16 \stemUp b16 ] \change Staff = "upper" \stemDown d'16 [ \stemDown fis'16 \=1) ] \change Staff = "lower" \stemUp dis16 _\=1( [ \stemUp b16 \stemUp fis'16 ] \change Staff = "upper" \stemDown gis'!16 [ \stemDown b'16 \stemDown cis''!16 \=1) ] |
   % m. 61
   \change Staff = "lower" \stemUp gis!8. _\=1( [ \stemUp dis'!8. \stemUp ais'!8. ^\=2( \stemUp <b e' bes'!>8. \=1) \=2) ] |
   % m. 62
@@ -1017,15 +1017,16 @@ preludeVoiceFive = {
   % m. 93
   \stemUp e,,2.~ |
   % m. 94
-  \stemUp e,,4.~ \stemUp e,,8.~ \stemUp e,,16*3/5 ^\=1( [ \stemUp g,,16*3/5 \stemUp a,,16*3/5 \stemUp b,,16*3/5 \stemUp d,16*3/5 |
+  \stemUp e,,4.~ \stemUp e,,8.~ \tuplet 5/3 { \stemUp e,,16 ^\=1( [ \stemUp g,, \stemUp a,, \stemUp b,, \stemUp d, ] } |
   % m. 95
-  \change Staff = "upper" \stemDown e,16*3/5 \stemDown g,16*3/5 \stemDown a,16*3/5 \stemDown b,16*3/5 \stemDown d16*3/5 \change Staff = "lower" \stemUp e16*3/5 \stemUp g16*3/5 \stemUp a16*3/5 \stemUp b16*3/5 \stemUp d'16*3/5 \change Staff = "upper" \stemDown e'16*3/5 \stemDown g'16*3/5 \stemDown a'16*3/5 \stemDown b'16*3/5 \stemDown d''16*3/5 \change Staff = "lower" \stemUp e''16*3/5 \stemUp g''16*3/5 \stemUp a''16*3/5 \stemUp b''16*3/5 \stemUp d'''16*3/5 \=1) ] |
+  \change Staff = "upper" \tuplet 5/3 { \stemDown e,16 [ \stemDown g, \stemDown a, \stemDown b, \stemDown d ] }
+  \change Staff = "lower" \tuplet 5/3 { \stemUp e16 [ \stemUp g \stemUp a \stemUp b \stemUp d' \=1) ] } r4. |
   % m. 96
-  \repeat tremolo 12 { <e'' g'' b''>32 d'''32 } |
+  R2. |
   % m. 97
-  \repeat tremolo 12 { <e'' g'' b''>32 d'''32 } |
+  R2. |
   % m. 98
-  <e'' g'' b''>16 r16 r16 r8. r4. |
+  R2. |
 }
 
 preludeVoiceSix = {
@@ -1038,9 +1039,9 @@ preludeVoiceSix = {
   % m. 4
   s1*3/4 |
   % m. 5
-  <g' a'>4.( fis'4.) |
+  g'4._\=1( fis'4. |
   % m. 6
-  g'4.( fis'4.) |
+  g'4. fis'4.\=1) |
   % m. 7
   \stemDown e'4. \stemDown b16 _\=1( [ \stemDown cis'!16 \stemDown e'16 \stemDown fis'16 \stemDown a'16 \stemDown b'16 \=1) ] |
   % m. 8
@@ -1220,7 +1221,7 @@ preludeVoiceSix = {
   % m. 95
   s1*3/4 |
   % m. 96
-  s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 s1*3/128 |
+  s2. |
   % m. 97
   s1*3/4 |
   % m. 98
@@ -1241,9 +1242,9 @@ preludeTimingOne = {
   % m. 6
   s1*3/4 s1*0 \! |
   % m. 7
-  s1*0 \> s1*3/8 s1*0 \! \< s1*3/8 s1*0 \! |
+  s2. |
   % m. 8
-  s1*0 \> s1*3/8 s1*0 \! \< s1*3/8 s1*0 \! |
+  s2. |
   % m. 9
   s1*0 \> s1*3/4 s1*0 \! |
   % m. 10
@@ -1255,21 +1256,21 @@ preludeTimingOne = {
   % m. 13
   s1*3/4 |
   % m. 14
-  s1*0 \pp s1*3/4 |
+  s2. |
   % m. 15
   s1*3/4 |
   % m. 16
   s1*3/4 |
   % m. 17
-  s1*0 \< s1*3/4 s1*0 \! |
+  s2. |
   % m. 18
-  s1*0 \p s1*3/4 |
+  s2. |
   % m. 19
   s1*3/4 |
   % m. 20
-  s1*0 \< s1*3/4 |
+  s2. |
   % m. 21
-  s1*3/4 s1*0 \! |
+  s2. |
   % m. 22
   s1*0 ^\markup { \italic "cresc." } \mp s1*3/4 |
   % m. 23
@@ -1291,7 +1292,7 @@ preludeTimingOne = {
   % m. 31
   s1*3/4 |
   % m. 32
-  s1*3/4 |
+  s1*0 \p s2. |
   % m. 33
   s1*3/4 |
   % m. 34
@@ -1337,13 +1338,13 @@ preludeTimingOne = {
   % m. 54
   s1*3/4 |
   % m. 55
-  \clef "bass" s1*3/4 |
+  \grace { \clef "bass" s16 } s1*3/4 |
   % m. 56
   \clef "treble" s1*3/4 |
   % m. 57
   s1*3/4 |
   % m. 58
-  \clef "bass" s1*0 \< s1*3/4 s1*0 \! |
+  \grace { \clef "bass" s16 } s1*0 \< s1*3/4 s1*0 \! |
   % m. 59
   s1*0 \mf s1*3/4 |
   % m. 60
@@ -1419,9 +1420,9 @@ preludeTimingOne = {
   % m. 95
   s1*3/8 \clef "treble" s1*3/8 |
   % m. 96
-  s1*0 \> s1*3/4 |
+  s2. |
   % m. 97
-  s1*3/16 s1*0 \! s1*9/16 |
+  s2. |
   % m. 98
   s2. |
 }
@@ -1538,9 +1539,9 @@ preludeTimingTwo = {
   % m. 55
   \clef "bass" s1*3/4 |
   % m. 56
-  \clef "treble" s1*3/8 \clef "bass" s1*3/16 \clef "treble" s1*3/16 |
+  s1*3/4 |
   % m. 57
-  s1*3/8 \clef "bass" s1*3/16 \clef "treble" s1*3/16 |
+  s1*3/4 |
   % m. 58
   \clef "bass" s1*3/4 |
   % m. 59
@@ -1616,11 +1617,11 @@ preludeTimingTwo = {
   % m. 94
   s1*9/16 s1*0 \< s1*3/16 \ottava #0 |
   % m. 95
-  s1*9/16 \clef "treble" s1*3/16 s1*0 \! |
+  s4. s1*0 \! s4. |
   % m. 96
-  s1*0 \sustainOff \sustainOn s1*3/4 |
+  s1*0 \sustainOff s2. |
   % m. 97
-  s1*3/16 s1*0 \sustainOff s1*9/16 |
+  s2. |
   % m. 98
   s2. |
 }

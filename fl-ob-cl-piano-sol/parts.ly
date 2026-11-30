@@ -9,10 +9,15 @@
   \bookOutputSuffix "flute"
   \header { instrument = "Flute" }
   \bookpart {
+    \paper {
+      system-system-spacing.basic-distance = #12
+      system-system-spacing.minimum-distance = #9
+      system-system-spacing.padding = #2
+    }
     \score {
       \new Staff << \preludeGlobal { \compressMMRests \preludeFluteMusic } >>
       \preludeHeader
-      \layout { }
+      \layout { #(layout-set-staff-size 17) }
     }
   }
   \bookpart {
@@ -51,7 +56,7 @@
   }
   \bookpart {
     \score {
-      \new Staff << \toccataGlobal { s2*177 \pageBreak } { \compressMMRests \toccataFluteMusic } >>
+      \new Staff << \toccataGlobal { s2*172 \pageBreak } { \compressMMRests \toccataFluteMusic } >>
       \toccataHeader
       \layout { }
     }
@@ -150,7 +155,7 @@
   }
   \bookpart {
     \score {
-      \new Staff << \toccataGlobal { s2*143 \pageBreak } { \compressMMRests \toccataClarinetMusic } >>
+      \new Staff << \toccataGlobal { s2*121 \pageBreak } { \compressMMRests \toccataClarinetMusic } >>
       \toccataHeader
       \layout { }
     }

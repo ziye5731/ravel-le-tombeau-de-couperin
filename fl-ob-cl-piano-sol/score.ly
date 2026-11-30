@@ -8,6 +8,11 @@ fugueScoreBreaks = { s1*19 \pageBreak s1*22 \pageBreak s1*20 }
 \header { instrument = "Flute, oboe, clarinet in B-flat and piano" }
 \book {
   \bookpart {
+    \paper {
+      system-system-spacing.basic-distance = #13
+      system-system-spacing.minimum-distance = #10
+      system-system-spacing.padding = #2.5
+    }
     \score {
       \new StaffGroup <<
         \new Staff \with { instrumentName = "Flute" shortInstrumentName = "Fl." } << \preludeGlobal \preludeFluteMusic >>
@@ -16,7 +21,7 @@ fugueScoreBreaks = { s1*19 \pageBreak s1*22 \pageBreak s1*20 }
         \preludeKeyboard { }
       >>
       \preludeHeader
-      \layout { }
+      \layout { #(layout-set-staff-size 13) }
     }
   }
   \bookpart {
