@@ -48,9 +48,9 @@ forlaneGlobal = {
   % m. 132–139
   \mark \markup \box "15" \bar ".|:" s2.*8 \bar ":|." |
   % m. 140
-  \mark \markup \box "16" s4.
+  s4.
   % m. 140 (second half)
-  s4. |
+  \mark \markup \box "16" s4. |
   % m. 141–147
   s2.*7 |
   % m. 148–155
@@ -119,25 +119,25 @@ forlaneVoiceOne = {
   % m. 28
   \stemUp fis'4 -- \stemUp e'8 \=1) \stemUp e'8. ^\=1( [ \stemUp fis'16 \stemUp d'!8 ] |
   % m. 29
-  \stemUp <b e'>4 \=1) r8 \stemUp g'''4. |
+  \stemUp <b e'>4 \=1) r8 \stemDown <g'' b''>8-. [ r16 <g'' b''>16-. <g'' b''>8-. ] |
   % m. 30
   \stemUp s4. \stemUp s4. |
   % m. 31
   \stemUp s4. \stemUp s4. |
   % m. 32
-  \stemUp cis'!4. \stemUp s4. |
+  s2. |
   % m. 33
-  \stemUp <cis'! e'>4. \stemUp g'''4. |
+  \stemUp <cis'! e'>4. \stemDown <g'' b''>8-. [ r16 <g'' b''>16-. <g'' b''>8-. ] |
   % m. 34
   \stemUp s4. \stemUp s4. |
   % m. 35
   \stemUp s4. \stemUp s4. |
   % m. 36
-  \stemUp cis'!4. \stemUp d'4 \stemUp a8 |
+  \stemUp <cis'! e'>4. \stemUp <d' fis'>4 \stemUp <a cis'>8 |
   % m. 37
-  \stemDown <fis b>4  ^\=1( r8 \stemUp g'''4. |
+  \stemDown <fis b>4-. r8 \stemDown <g'' b''>8-. [ r16 <g'' b''>16-. <g'' b''>8-. ] |
   % m. 38
-  \stemDown fis4 r8 \stemUp s8. \stemUp s16 \stemUp s8 |
+  \stemUp <fis b>4 r8 s4. |
   % m. 39
   \stemUp s8. \stemUp s16 \stemUp s8 \stemUp s8. \stemUp s16 \stemUp s8 |
   % m. 40
@@ -145,7 +145,7 @@ forlaneVoiceOne = {
   % m. 41
   \stemUp s8 \stemUp s8 \stemUp s8 \stemUp s4 \stemUp s8 |
   % m. 42
-  \stemUp s4 r8 \stemUp s8. \stemUp s16 \stemUp s8 |
+  s2. |
   % m. 43
   \stemUp s8. \stemUp s16 \stemUp s8 \stemUp s8. \stemUp s16 \stemUp s8 |
   % m. 44
@@ -153,23 +153,23 @@ forlaneVoiceOne = {
   % m. 45
   \stemUp s8 \stemUp s8 \stemUp s8 \stemUp s4 \stemUp s8 |
   % m. 46
-  \stemUp fis'4 \=1) r8 \stemUp g'''4. |
+  s4. \stemDown <g'' b''>8-. [ r16 <g'' b''>16-. <g'' b''>8-. ] |
   % m. 47
   \stemUp s4. \stemUp s4. |
   % m. 48
   \stemUp s4. \stemUp s4. |
   % m. 49
-  \stemUp cis'!4. \stemUp s4. |
+  s2. |
   % m. 50
-  \stemUp <cis'! e'>4. \stemUp g'''4. |
+  \stemUp <cis'! e'>4. \stemDown <g'' b''>8-. [ r16 <g'' b''>16-. <g'' b''>8-. ] |
   % m. 51
   \stemUp s4. \stemUp s4. |
   % m. 52
   \stemUp s4. \stemUp s4. |
   % m. 53
-  \stemUp cis'!4. \stemUp d'4 \stemUp a8 |
+  \stemUp <cis'! e'>4. \stemUp <d' fis'>4 \stemUp <a cis'>8 |
   % m. 54
-  \stemUp cis'!4. \stemDown d'4 \stemDown a8 |
+  \stemUp <cis'! e'>4. \stemUp <d' fis'>4 \stemUp <a cis'>8 |
   % m. 55
   \stemDown gis!8. \stemDown s16 \stemDown s8 \stemDown s4. |
   % m. 56
@@ -187,11 +187,11 @@ forlaneVoiceOne = {
   % m. 62
   \stemUp s4 \stemUp s8 \stemUp s8. \stemUp s16 \stemUp s8 |
   % m. 63
-  \stemUp <g b>8 r8 \stemDown d''8 \stemDown s4 \stemDown cis''!8 |
+  \stemUp <g b>8 r8 \stemDown d''8 \stemDown d''4 \stemDown cis''!8 |
   % m. 64
   \stemDown b'4 \stemDown cis''!8 \stemDown cis''4 \stemDown cis''8 |
   % m. 65
-  \stemDown d''4 s8 s4 s8 |
+  \stemDown d''4 s4. s8 |
   % m. 66
   \stemDown b'4 \stemDown cis''!8 s4. |
   % m. 67
@@ -199,11 +199,11 @@ forlaneVoiceOne = {
   % m. 68
   s2. |
   % m. 69
-  \stemDown cis''!4.~ \stemDown cis''8. \stemDown s16 \stemDown cis''8 |
+  \stemDown cis''!4. s4. |
   % m. 70
-  \stemDown <a' d''>4 \stemDown <cis''! fis''>8 \repeat tremolo 6 { \stemDown <gis'! e''>32 ^\=1( \stemDown fis''32 } |
+  \stemDown a'4 cis''!8 gis'!16-> ^\=3( [ b'16 gis'16 b'16 gis'16 b'16 ] |
   % m. 71
-  \stemDown <gis'! e''>8 \=1) -. r8 \stemDown <d'' fis''>8 \grace { \stemUp <fis'' d''>32 ^\=1( [ \stemUp g''32 ] } \stemDown fis''4 \=1) \stemDown <cis''! e''>8  |
+  \stemDown gis'!8-. \=3) r8 d''8 d''4 cis''!8 |
   % m. 72
   \stemDown gis'!8 r8 \stemDown g''8 \stemDown s4 \stemDown fis''8 |
   % m. 73
@@ -221,7 +221,7 @@ forlaneVoiceOne = {
   % m. 79
   \stemDown s8. \stemDown s16 \stemDown s8 \stemDown g''8. \stemDown s16 \stemDown s8 |
   % m. 80
-  \stemDown <ais''! cis'''!>4 \stemDown <ais'' cis'''>8 \stemDown <ais'' cis'''>4 \stemDown <a''! c'''!>8 |
+  \stemDown cis'''!4 <ais''! cis'''>8 <ais'' cis'''>4 <a''! c'''!>8 |
   % m. 81
   \stemDown <ais''! cis'''!>4 \stemDown <a''! c'''!>8 \stemDown <a'' c'''>4 \stemDown <fis'' b''>8 |
   % m. 82
@@ -237,7 +237,7 @@ forlaneVoiceOne = {
   % m. 87
   \stemDown b''8 \stemDown s8 \stemDown a''8 \stemDown s8 \stemDown s8 \stemDown <c'' e''>8 |
   % m. 88
-  \stemDown ais'!8 r8 \stemDown d''8 \stemDown s4 \stemDown cis''8 |
+  \stemDown ais'!8 r8 \stemDown d''8 \stemDown d''4 \stemDown cis''!8 |
   % m. 89
   \stemDown <b' d''>4 \stemDown <cis''! e''>8 \stemDown <cis'' e''>4 \stemDown <cis'' e''>8 |
   % m. 90
@@ -251,9 +251,9 @@ forlaneVoiceOne = {
   % m. 94
   \stemDown cis''!4.~ \stemDown cis''8. \stemDown s16 \stemDown cis''8 |
   % m. 95
-  \stemDown <a' d''>4 \stemDown <cis''! fis''>8 \repeat tremolo 6 { \stemDown <gis'! e''>32 ^\=1( \stemDown fis''32 } |
+  \stemDown a'4 cis''!8 gis'!16-> ^\=3( [ b'16 gis'16 b'16 gis'16 b'16 ] |
   % m. 96
-  \stemUp <gis'! e''>8 \=1) s1*1/8 s1*1/8 \stemDown dis''!4.~ ^\=1( -> |
+  \stemUp gis'!8-. \=3) s4 \stemDown dis''!4.~ ^\=1( -> |
   % m. 97
   \stemDown dis''8. [ \stemDown bis'!16 \stemDown dis''!8 ] \stemUp bis'8. [ \stemUp b'!16 \stemUp cis'!8 ] |
   % m. 98
@@ -309,7 +309,7 @@ forlaneVoiceOne = {
   % m. 123
   \stemUp fis'4 -- \stemUp e'8 \=1) \stemUp e'8. ^\=1( [ \stemUp fis'16 \stemUp d'!8 \=1) ] |
   % m. 124
-  \stemUp <g! b>8 r8 \stemUp <e' gis'!>8 \stemDown s4. |
+  \stemUp g!8 r8 \stemUp <e' gis'!>8 \stemDown s4. |
   % m. 125
   \stemUp <e' gis'>4 \stemUp <fis' a'>8 \stemUp <fis' a'>8. \stemUp e'16 \stemUp <fis' a'>8 |
   % m. 126
@@ -325,7 +325,7 @@ forlaneVoiceOne = {
   % m. 131
   \stemUp <cis'' e'' fis'' b''>8. [ \stemUp <cis'' a''>16 \stemUp <b' e'' gis''>8 -. ] \stemDown <a' e'' fis''>8. [ \stemDown <fis' a' cis''>16 _\=1( \stemDown <fis' b' dis''>8 \=1) -. ] |
   % m. 132
-  \stemDown <gis' b'>8 r8 \stemDown <g''! b''>8 \stemDown s4. |
+  \stemUp <gis' b'>8 r8 \stemDown <g''! b''>8 s4. |
   % m. 133
   \stemDown <g''~ b''~>4. \stemDown <g'' b''>8. \stemDown s16 \stemDown <gis''! bes''!>8 |
   % m. 134
@@ -333,7 +333,7 @@ forlaneVoiceOne = {
   % m. 135
   \stemDown <f''~ a''~>4. \stemDown <f'' a''>8. \stemDown s16 \stemDown aes''!8 |
   % m. 136
-  \stemDown <b' e'' aes''!>4 \stemUp <e' gis'!>8 \stemUp s4. |
+  \stemDown <b' e'' aes''!>4 \stemDown <e' gis'!>8 s4. |
   % m. 137
   \stemUp gis'4 \stemUp <dis' gis'>8 \stemUp <dis' gis'>8. \stemUp s16 \stemUp <dis' gis'>8 |
   % m. 138
@@ -341,51 +341,51 @@ forlaneVoiceOne = {
   % m. 139
   \stemDown <bis' e'' gis''>8. \stemDown eis''!16 \stemDown cis''8 \stemDown <a' cis''>8. \stemDown a'16 \stemDown b'!8 |
   % m. 140
-  \stemDown <gis' b' e''>4 r8
+  \stemDown <gis' b'>4 r8
   % m. 140 (second half)
-  \stemDown c'''8 \stemDown s8 \stemDown s8 |
+  \stemDown <dis'! f'! c''>4. |
   % m. 141
-  \stemDown dis'''!8 \stemDown s8 \stemDown s8 \stemDown c'''8 \stemDown s8 \stemDown s8 |
+  \stemDown <cis'! e' ais'!>4. <dis'! f'! c''>4. |
   % m. 142
-  \stemDown dis'''!8 \stemDown s8 \stemDown s8 \stemDown c'''!8 \stemDown gis''!8 \stemDown f''!8 |
+  \stemDown <cis'! e' ais'!>4. <dis'! f'! c''>4. |
   % m. 143
-  \stemDown e''8 \stemDown fis''!8 \stemDown e''8 \stemUp s4. |
+  \stemDown <e' fis'! b'>4 s8 \stemDown <e' fis' a'>4-> s8 |
   % m. 144
-  \stemDown d''8 \stemDown s8 \stemDown s8 \stemDown c'''8 \stemDown s8 \stemDown s8 |
+  \stemDown <e' g' b'>4 fis'8 \stemDown <dis'! f'! c''>4 s8 |
   % m. 145
-  \stemDown dis'''!8 \stemDown s8 \stemDown s8 \stemDown c'''8 \stemDown s8 \stemDown s8 |
+  \stemDown <cis'! e' ais'!>4. <dis'! f'! c''>4. |
   % m. 146
-  \stemDown dis'''!8 \stemDown s8 \stemDown s8 \stemDown c'''!8 \stemDown gis''!8 \stemDown f''!8 |
+  \stemDown <cis'! e' ais'!>4. <dis'! f'! c''>4. |
   % m. 147
-  \stemDown e''8 \stemDown fis''!8 \stemDown e''8 \stemUp s4. |
+  \stemDown <e' fis'! b'>4 s8 \stemDown <e' fis' a'>4-> s8 |
   % m. 148
-  \stemDown b'4 r8 \stemUp s8 \stemUp s8 \stemUp fis'8 |
+  \stemDown <e' g'>4-. r8 s4. |
   % m. 149
-  \stemUp s8 \stemUp s8 \stemUp gis'!8 \stemUp s8 \stemUp s8 \stemUp fis'!8 |
+  \stemDown <b d'>4--( <bis! dis'!>8) s4 <ais! cis'!>8-. |
   % m. 150
-  \stemUp s8 \stemUp s8 \stemUp gis'!8 \stemUp s8 \stemUp s8 \stemUp fis'!8 |
+  \stemDown <b d'>4--( <bis! dis'!>8) s4 <ais! cis'!>8-. |
   % m. 151
-  \stemUp s8 \stemUp s8 \stemUp cis'!8 \stemUp s8 \stemUp s8 \stemUp ais!8 |
+  \stemDown <cis'! gis'!>4( a'8) <cis' fis'>4 s8 |
   % m. 152
-  \stemUp <gis! b!>4 r8 \stemUp s8 \stemUp s8 \stemUp g'!8 |
+  \stemDown <gis! b!>4-. r8 s4 <eis! b e'>8-. |
   % m. 153
-  \stemUp s8 \stemUp s8 \stemUp ais'!8 \stemUp s8 \stemUp s8 \stemUp g'!8 |
+  \stemDown s4 <fisis! cis'! fis'>8-. s4 <eis! b e'>8-. |
   % m. 154
-  \stemUp s8 \stemUp s8 \stemUp ais'!8 \stemUp s8 \stemUp s8 \stemUp g'!8 |
+  \stemDown s4 <fisis! cis'! fis'>8-. s4 <eis! b e'>8-. |
   % m. 155
-  \stemUp s8 \stemUp s8 \stemUp eis'!8 \stemUp d'!8 \stemUp cis'!8 \stemUp c'!8 |
+  \stemDown s4 cis'!8-. s4. |
   % m. 156
-  \stemUp <g! b e'>4  r8 \stemUp e'8. _\=1( [ \stemUp ais'!16 \stemUp b'8 \=1) ] |
+  \stemUp <g! b>4 r8 e'8-. [ r16 ais'!16-. b'8-. ] |
   % m. 157
-  \stemUp <dis'! g'! dis''!>2. -> |
+  \stemUp <dis'! g'! dis''!>2.-> |
   % m. 158
-  \stemUp <g b>8. \stemUp s16 \stemUp s8 \stemUp <dis'!~ gis'!~>4. |
+  \stemUp <g b>8. s16 s8 \stemDown <dis'!~ gis'!~>4. |
   % m. 159
-  \stemUp <dis' gis'>4. \stemUp <g! b>8. \stemUp s16 \stemUp s8 |
+  \stemDown <dis' gis'>4. \stemDown <g! b>8. s16 s8 |
   % m. 160
-  \stemUp dis''!8  s1*1/4 \stemUp dis'''!8 s1*1/4 |
+  s4. e'''8-. [ r16 ais'''!16-. b'''8-. ] |
   % m. 161
-  \stemDown s8 r8 r8 \stemDown s4. |
+  dis''''!8-. r8 r8 \grace { b''32( [ a''32 ] } b''4.) |
   % m. 162
   R1*3/4 |
 }
@@ -452,17 +452,17 @@ forlaneVoiceTwo = {
   % m. 30
   \stemDown s8. \stemDown s16 \stemDown s8 \stemDown s8. \stemDown s16 \stemDown s8 |
   % m. 31
-  \stemDown fis'8. ^\=3( [ \stemDown e'16 \stemDown d'8 \=3) ] \stemDown fis'8 ^\=1( [ \stemDown e'8 \stemDown b8 \=1) ] |
+  \stemDown fis'8. ^\=3( [ e'16 d'8 \=3) ] \grace { fis'32->[ ^\=1( g'32] } fis'8[ e'8 b8 \=1) ] |
   % m. 32
-  \stemDown b4 ^\=2( \stemDown a8 \=2) \stemDown fis'8 ^\=1( [ \stemDown e'8 \stemDown b8 \=1) ] |
+  \stemDown \grace { b32->[ ^\=2( cis'!32] } <b cis'!>4 a8 \=2) \grace { fis'32->[ _\=1( g'32] } fis'8[ e'8 b8 \=1) ] |
   % m. 33
-  \stemDown s4 \stemDown s8 \stemDown s8. \stemDown s16 \stemDown s8 |
+  \stemDown \grace { b32->[ ^\=2( cis'!32] } b4 a8 \=2) s4. |
   % m. 34
   \stemDown s8. \stemDown s16 \stemDown s8 \stemDown s8. \stemDown s16 \stemDown s8 |
   % m. 35
-  \stemDown fis'8. ^\=3( [ \stemDown e'16 \stemDown d'8 \=3) ] \stemDown fis'8 ^\=1( [ \stemDown e'8 \stemDown b8 \=1) ] |
+  \stemDown fis'8. ^\=3( [ e'16 d'8 \=3) ] \grace { fis'32->[ ^\=1( g'32] } fis'8[ e'8 b8 \=1) ] |
   % m. 36
-  \stemDown b4 ^\=2( \stemDown a8 \=2) \stemDown fis4. |
+  \stemDown \grace { b32->[ ^\=2( cis'!32] } b4 a8 \=2) fis4. |
   % m. 37
   \stemDown s4 s1*1/8 \stemDown s8. \stemDown s16 \stemDown s8 |
   % m. 38
@@ -474,31 +474,31 @@ forlaneVoiceTwo = {
   % m. 41
   \stemDown b'4. \stemDown eis'!4. |
   % m. 42
-  \stemDown fisis'!4 s1*1/8 \stemDown ais!4. |
+  \stemDown <fisis'! ais'!>4 s8 <ais! dis'!>4. |
   % m. 43
-  \stemDown cis'!4. \stemDown b4. |
+  \stemDown <cis'! eis'!>4. <b dis'!>4. |
   % m. 44
-  \stemDown fisis'!4. \stemDown fis'!4. |
+  \stemDown <fisis'! ais'!>4. <fis'! a'!>4. |
   % m. 45
-  \stemDown s4. \stemDown s4. |
+  \stemDown dis'!4. b4. |
   % m. 46
   \stemUp ais!4 s1*1/8 \stemDown s8. \stemDown s16 \stemDown s8 |
   % m. 47
   \stemDown s8. \stemDown s16 \stemDown s8 \stemDown s8. \stemDown s16 \stemDown s8 |
   % m. 48
-  \stemDown fis'8. ^\=3( [ \stemDown e'16 \stemDown d'8 \=3) ] \stemDown fis'8 ^\=1( [ \stemDown e'8 \stemDown b8 \=1) ] |
+  \stemDown fis'8. ^\=3( [ e'16 d'8 \=3) ] \grace { fis'32->[ ^\=1( g'32] } fis'8[ e'8 b8 \=1) ] |
   % m. 49
-  \stemDown b4 ^\=2( \stemDown a8 \=2) \stemDown fis'8 ^\=1( [ \stemDown e'8 \stemDown b8 \=1) ] |
+  \stemDown \grace { b32->[ ^\=2( cis'!32] } <b cis'!>4 a8 \=2) \grace { fis'32->[ _\=1( g'32] } fis'8[ e'8 b8 \=1) ] |
   % m. 50
-  \stemDown s4 \stemDown s8 \stemDown s8. \stemDown s16 \stemDown s8 |
+  \stemDown \grace { b32->[ ^\=2( cis'!32] } b4 a8 \=2) s4. |
   % m. 51
   \stemDown s8. \stemDown s16 \stemDown s8 \stemDown s8. \stemDown s16 \stemDown s8 |
   % m. 52
-  \stemDown fis'8. ^\=3( [ \stemDown e'16 \stemDown d'8 \=3) ] \stemDown fis'8 ^\=1( [ \stemDown e'8 \stemDown b8 \=1) ] |
+  \stemDown fis'8. ^\=3( [ e'16 d'8 \=3) ] \grace { fis'32->[ ^\=1( g'32] } fis'8[ e'8 b8 \=1) ] |
   % m. 53
-  \stemDown b4 ^\=1( \stemDown a8 \=1) \stemDown fis4. |
+  \stemDown \grace { b32->[ ^\=2( cis'!32] } b4 a8 \=2) fis4. |
   % m. 54
-  \stemDown b4 ^\=1( \stemDown a8 \=1) s1*3/8 |
+  \stemDown \grace { b32->[ ^\=2( cis'!32] } b4 a8 \=2) s4. |
   % m. 55
   s1*3/4 |
   % m. 56
@@ -516,7 +516,7 @@ forlaneVoiceTwo = {
   % m. 62
   \stemDown cis'!8. _\=2( [ \stemDown e16 \stemDown cis'8 \=2) ] \stemDown c'!4. |
   % m. 63
-  s1*3/8 \stemDown d''4 s1*1/8 |
+  s2. |
   % m. 64
   s1*3/4 |
   % m. 65
@@ -530,9 +530,9 @@ forlaneVoiceTwo = {
   % m. 69
   s1*3/4 |
   % m. 70
-  s1*3/8 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 |
+  s2. |
   % m. 71
-  s1*3/8 \stemDown d''4 s1*1/8 |
+  s2. |
   % m. 72
   s1*3/8 \stemDown g''4 s1*1/8 |
   % m. 73
@@ -566,7 +566,7 @@ forlaneVoiceTwo = {
   % m. 87
   s1*3/4 |
   % m. 88
-  s1*3/8 \stemDown d''4 s1*1/8 |
+  s2. |
   % m. 89
   s1*3/4 |
   % m. 90
@@ -580,7 +580,7 @@ forlaneVoiceTwo = {
   % m. 94
   s1*3/4 |
   % m. 95
-  s1*3/8 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 s1*1/32 |
+  s2. |
   % m. 96
   \change Staff = "lower" \stemUp e'8. ^\=2( [ \change Staff = "upper" \stemDown ais'!16 \stemDown b'8 \=2) ] s1*3/8 |
   % m. 97
@@ -678,7 +678,7 @@ forlaneVoiceTwo = {
   % m. 142
   s1*3/4 |
   % m. 143
-  s1*3/8 \stemDown cis''!4. |
+  s2. |
   % m. 144
   s1*3/4 |
   % m. 145
@@ -686,7 +686,7 @@ forlaneVoiceTwo = {
   % m. 146
   s1*3/4 |
   % m. 147
-  s1*3/8 \stemDown cis''!4. |
+  s2. |
   % m. 148
   s1*3/4 |
   % m. 149
@@ -795,13 +795,13 @@ forlaneVoiceFour = {
   % m. 37
   s1*3/4 |
   % m. 38
-  s1*3/4 |
+  s4. \stemUp <fis' ais'!>4. |
   % m. 39
-  s1*3/4 |
+  \stemUp <dis'! fisis'!>4. \stemUp <e' gis'!>4. |
   % m. 40
-  s1*3/4 |
+  \stemUp <cis'! eis'!>4. \stemUp <fis' ais'!>4. |
   % m. 41
-  s1*3/4 |
+  \stemUp <dis'! fis'>4. s4. |
   % m. 42
   s1*3/4 |
   % m. 43
@@ -1066,7 +1066,7 @@ forlaneVoiceFive = {
   % m. 8
   \stemDown <g! ais!>4 _\=2( -- \stemUp b,8 \=2) \stemDown <fis a!>4 _\=2( \stemUp b,8 \=2) |
   % m. 9
-  \stemUp <e, b,>4. \stemDown <gis!~ bis!~ e'~>4. |
+  \stemUp <e, b,>4-. r8 \stemUp <gis!~ bis!~ e'~>4.-> |
   % m. 10
   \stemUp <gis bis e'>4. \stemUp <dis'! eis'! gis'! b'!>4 _\=2( -> \stemUp cis'!8 \=2) |
   % m. 11
@@ -1110,49 +1110,49 @@ forlaneVoiceFive = {
   % m. 30
   \stemDown g4 \stemUp b,8 \stemUp e,4 \stemUp b,8 |
   % m. 31
-  \stemDown g4 r8 \stemDown <b' d'' e''>4. -> |
+  \stemUp g4-. r8 s4. |
   % m. 32
-  \stemUp <a, g>4. \stemDown <b' d'' e''>4. -> |
+  \stemUp <a, g>4. s4. |
   % m. 33
   \stemUp <a, g>4. \stemUp e,4 \stemUp b,8 |
   % m. 34
   \stemDown g4 \stemUp b,8 \stemUp e,4 \stemUp b,8 |
   % m. 35
-  \stemDown g4 r8 \stemDown <b' d'' e''>4. -> |
+  \stemUp g4-. r8 s4. |
   % m. 36
   \stemUp <a, g>4. \stemUp <d, a,>4 _\=2( \stemUp <fis, cis!>8 |
   % m. 37
   \stemUp <b,, fis,>4 \=2) r8 \stemUp e,4 _\=2( \stemUp b,8 \=2) |
   % m. 38
-  \stemUp <b,, fis,>4 s1*1/8 \stemUp <dis'! fis' ais'!>4. |
+  \stemUp <b,, fis,>4 s8 \stemUp dis'!4. |
   % m. 39
-  \stemUp <bis! dis'! fisis'!>4. \stemUp <cis'! e' gis'!>4. -- |
+  \stemUp bis!4. cis'!4.-- |
   % m. 40
-  \stemUp <ais! cis'! eis'!>4. -> \stemUp <dis'! fis' ais'!>4. |
+  \stemUp ais!4.-> dis'!4. |
   % m. 41
-  \stemUp <gis! dis'! fis'>4. \stemUp ais!4. |
+  \stemUp gis!4. ais!4. |
   % m. 42
-  \stemUp dis'!4 \stemDown dis!8~ -> \stemDown dis4.~ |
+  \stemUp dis'!4 \stemDown dis!8->~ dis4.~ |
   % m. 43
-  \stemDown dis2. |
+  \stemDown dis2.~ |
   % m. 44
-  \stemUp e'4. \stemUp dis'!4. |
+  \stemDown dis4 dis8->~ dis4.~ |
   % m. 45
-  \stemUp c'4. \stemUp gis!4. |
+  \stemDown dis4. cis!4. _\=5( |
   % m. 46
-  \stemDown fis4 _\=1( \stemUp fis,8 \=1) \stemUp e,4 \stemUp b,8 |
+  \stemDown fis4 \=5) fis,8 \stemUp e,4 b,8 |
   % m. 47
   \stemDown g4 \stemUp b,8 \stemUp e,4 \stemUp b,8 |
   % m. 48
-  \stemDown g4 r8 \stemDown <b' d'' e''>4. -> |
+  \stemUp g4-. r8 s4. |
   % m. 49
-  \stemUp <a, g>4. \stemDown <b' d'' e''>4. -> |
+  \stemUp <a, g>4. s4. |
   % m. 50
   \stemUp <a, g>4. \stemUp e,4 \stemUp b,8 |
   % m. 51
   \stemDown g4 \stemUp b,8 \stemUp e,4 \stemUp b,8 |
   % m. 52
-  \stemDown g4 r8 \stemDown <b' d'' e''>4. |
+  \stemUp g4-. r8 s4. |
   % m. 53
   \stemUp <a, g>4. \stemUp <d, a,>4 _\=1( \stemUp <fis, cis!>8 \=1) |
   % m. 54
@@ -1166,11 +1166,11 @@ forlaneVoiceFive = {
   % m. 58
   \stemDown <g! ais!>4 _\=1( -- \stemUp b,8 \=1) \stemDown <fis a!>4 _\=1( \stemUp b,8 \=1) |
   % m. 59
-  \stemUp <e, b,>4. \stemDown b8. ^\=2( [ \stemDown dis'!16 \stemDown e'8~ \=2) ] |
+  \stemUp <e, b,>4-. r8 \stemUp <g e'>4.-> |
   % m. 60
   \stemUp <bis! e'>4. -> \stemUp a4. |
   % m. 61
-  \stemDown eis'!8. [ \stemDown e'!16 \stemDown fis8 ] \stemDown e'4 ^\=1( \stemDown fis8 \=1) |
+  \stemUp <fis, a eis'!>4-> fis,8-. \stemUp <fis, a e'>4 fis,8-. |
   % m. 62
   \stemDown <g! ais!>4 _\=2( \stemUp b,8 \=2) \stemDown <fis a!>4 _\=2( \stemUp b,8 \=2) |
   % m. 63
@@ -1188,11 +1188,11 @@ forlaneVoiceFive = {
   % m. 69
   \stemUp <b~ a'~>4. \stemUp <b a'>4 \stemUp <b a'>8 |
   % m. 70
-  \stemUp <b fis'>4 \stemUp <b a'>8 \stemUp b'8 _\=2( -. [ \stemUp e'8 -. \stemUp b8 -. ] |
+  \stemUp <b fis'>4 <b a'>8 s4. |
   % m. 71
-  \stemUp e8 \=2) -. r8 r8 \stemUp b'4 \stemUp a'8 _\=2( |
+  \stemUp e8-. r8 r8 \stemUp b'4 \stemUp a'8 |
   % m. 72
-  \stemUp e8 \=2) -. r8 r8 \stemDown e''8 -. r8 r8 |
+  \stemUp e8-. r8 r8 \stemDown e''8-. r8 r8 |
   % m. 73
   \stemDown e''8 -. r8 r8 \stemDown e''8 -. r8 r8 |
   % m. 74
@@ -1238,7 +1238,7 @@ forlaneVoiceFive = {
   % m. 94
   \stemUp <b~ a'~>4. \stemUp <b a'>4 \stemUp <b a'>8 |
   % m. 95
-  \stemUp <b fis'>4 \stemUp <b a'>8 \stemUp b'8 _\=2( -. [ \stemUp e'8 -. \stemUp b8 \=2) -. ] |
+  \stemUp <b fis'>4 <b a'>8 s4. |
   % m. 96
   \stemDown e4. \stemDown <gis!~ bis!~ e'~>4. -> |
   % m. 97
@@ -1248,15 +1248,15 @@ forlaneVoiceFive = {
   % m. 99
   \stemDown <g! ais!>4 _\=1( -- \stemUp b,8 \=1) \stemDown <fis a!>4 _\=1( \stemUp b,8 \=1) |
   % m. 100
-  \stemUp <e, b,>4. \stemDown b8. ^\=2( [ \stemDown dis'!16 \stemDown e'8~ \=2) ] |
+  \stemUp <e, b,>4-. r8 \stemUp <g e'>4.-> |
   % m. 101
   \stemUp <bis! e'>4. -> \stemUp a4. |
   % m. 102
-  \stemDown eis'!8. [ \stemDown e'!16 \stemDown fis8 ] \stemDown e'4 _\=1( \stemDown fis8 \=1) |
+  \stemUp <fis, a eis'!>4-> fis,8-. \stemUp <fis, a e'>4 fis,8-. |
   % m. 103
   \stemDown <g! ais!>4 _\=1( \stemUp b,8 \=1) \stemDown <fis a!>4 _\=1( \stemUp b,8 \=1) |
   % m. 104
-  \stemUp <e, b,>4. \stemDown <gis!~ bis!~ e'~>4. |
+  \stemUp <e, b,>4-. r8 \stemUp <gis!~ bis!~ e'~>4.-> |
   % m. 105
   \stemUp <gis bis e'>4. \stemUp <dis'! eis'! gis'! b'!>4 _\=2( -> \stemUp cis'!8 \=2) |
   % m. 106
@@ -1330,37 +1330,37 @@ forlaneVoiceFive = {
   % m. 140
   \stemUp <e, b,>4 r8
   % m. 140 (second half)
-  \stemUp <dis'! f'! c''>4 _\=1( \stemUp a8 \=1) |
+  s4 a8-. |
   % m. 141
-  \stemUp <cis'! e' ais'!>4 _\=1( \stemUp e8 \=1) \stemUp <dis'! f'! c''!>4 _\=1( \stemUp a8 \=1) |
+  s4 e8-. s4 a8-. |
   % m. 142
-  \stemUp <cis'! e' ais'!>4 _\=2( \stemUp e8 \=2) \stemUp <dis'! f'! c''!>4 _\=2( \stemUp a8 \=2) |
+  s4 e8-. s4 a8-. |
   % m. 143
-  \stemUp <e' fis'! b'>4 _\=1( \stemUp b8 \=1) \stemUp <e' fis' a'>4 _\=1( -> \stemUp b8 \=1) |
+  s4 b8-. s4 b8-. |
   % m. 144
-  \stemUp <e' g' b'>4 _\=1( \stemDown fis''8 \=1) \stemUp <dis'! f'! c''>4 _\=1( \stemUp a8 \=1) |
+  s4. s4 a8-. |
   % m. 145
-  \stemUp <cis'! e' ais'!>4 _\=1( \stemUp e8 \=1) \stemUp <dis'! f'! c''!>4 _\=1( \stemUp a8 \=1) |
+  s4 e8-. s4 a8-. |
   % m. 146
-  \stemUp <cis'! e' ais'!>4 _\=2( \stemUp e8 \=2) \stemUp <dis'! f'! c''!>4 _\=2( \stemUp a8 \=2) |
+  s4 e8-. s4 a8-. |
   % m. 147
-  \stemUp <e' fis'! b'>4 _\=2( \stemUp b8 \=2) \stemUp <e' fis' a'>4 _\=2( -> \stemUp b8 \=2) |
+  s4 b8-. s4 b8-. |
   % m. 148
-  \stemUp <e' g'>4 r8 \stemDown <a, e bis!>4 ^\=1( \stemDown <ais! cis'!>8 \=1) |
+  \stemUp e4-. r8 <a, e~>4. |
   % m. 149
-  \stemDown <e b! d'!>4 ^\=1( -- \stemDown <bis! dis'!>8 \=1) \stemDown <a, e bis>4 ^\=1( \stemDown <ais! cis'!>8 \=1) |
+  \stemUp e4. <a, e~>4. |
   % m. 150
-  \stemDown <e b! d'!>4 ^\=1( -- \stemDown <bis! dis'!>8 \=1) \stemDown <a, e bis>4 ^\=1( \stemDown <ais! cis'!>8 \=1) |
+  \stemUp e4. <a, e>4. |
   % m. 151
-  \stemUp <fis, cis! gis!>4 ^\=1( \stemDown a8 \=1) \stemUp dis,!4 ^\=1( \stemDown <cis fis>8 \=1) |
+  \stemUp <fis, cis!>4. <dis,! fis>4. |
   % m. 152
-  \stemUp gis,!4 r8 \stemUp cis,!4 _\=1( \stemDown <eis! b e'!>8 \=1) |
+  \stemUp gis,!4-. r8 cis,!4. |
   % m. 153
-  \stemUp dis,!4 _\=1( -- \stemDown <fisis! cis'! fis'!>8 \=1) \stemUp cis,!4 _\=1( \stemDown <eis! b e'!>8 \=1) |
+  \stemUp dis,!4. cis,!4. |
   % m. 154
-  \stemUp dis,!4 _\=1( -- \stemDown <fisis! cis'! fis'!>8 \=1) \stemUp cis,!4 _\=1( \stemDown <eis! b e'!>8 \=1) |
+  \stemUp dis,!4. cis,!4. |
   % m. 155
-  \stemUp fis,4 _\=2( \stemDown cis'!8 \=2) \stemDown <b, a>4 _\=2( \stemDown gis!8 \=2) |
+  \stemUp fis,4. b,4. |
   % m. 156
   \stemUp <e, b,>4 r8 r4 r8 |
   % m. 157
@@ -1370,7 +1370,7 @@ forlaneVoiceFive = {
   % m. 159
   \stemUp <a c' eis'>4. \stemUp e,4 -. r8 |
   % m. 160
-  \stemUp <g' b' e''>8. [ \change Staff = "upper" \stemDown ais''!16 \stemDown b''8 ] \change Staff = "lower" \stemUp <g'' b'' e'''>8. [ \change Staff = "upper" \stemDown ais'''!16 \stemDown b'''8 ] |
+  \change Staff = "lower" \stemUp <e' g' b'>8-. r8 r8 \stemUp <g'' b''>8-. r8 r8 |
   % m. 161
   \change Staff = "lower" \stemDown <g''' b'''>8 r8 r8 \stemDown <b e' b'>4. |
   % m. 162
@@ -1465,9 +1465,9 @@ forlaneVoiceSix = {
   % m. 43
   s1*3/4 |
   % m. 44
-  \stemDown dis4 \stemDown dis!8~ \stemDown dis4.~ |
+  \stemUp e'4. dis'!4. |
   % m. 45
-  \stemDown dis4. \stemDown cis!4. |
+  \stemUp c'4. gis!4. |
   % m. 46
   s1*3/4 |
   % m. 47
@@ -1497,7 +1497,7 @@ forlaneVoiceSix = {
   % m. 59
   s1*3/4 |
   % m. 60
-  \stemDown gis'!4.~ \stemDown gis'8. [ \stemDown eis'!16 \stemDown gis'8 ] |
+  s2. |
   % m. 61
   s1*3/4 |
   % m. 62
@@ -1579,7 +1579,7 @@ forlaneVoiceSix = {
   % m. 100
   s1*3/4 |
   % m. 101
-  \stemDown gis'!4.~ \stemDown gis'8. [ \stemDown eis'!16 \stemDown gis'8 ] |
+  s2. |
   % m. 102
   s1*3/4 |
   % m. 103
@@ -1708,7 +1708,7 @@ forlaneVoiceSix = {
 
 forlaneTimingOne = {
   % m. 1
-  \key g \major s1*0 \p s1*3/4 |
+  \key g \major s1*0\p s2. |
   % m. 2
   s1*3/4 |
   % m. 3
@@ -1764,25 +1764,25 @@ forlaneTimingOne = {
   % m. 28
   s1*3/4 |
   % m. 29
-  s1*3/8 s1*0 \pp s1*3/8 |
+  \clef treble s2. |
   % m. 30
   s1*3/4 |
   % m. 31
-  \clef "bass" s1*3/4 |
+  s4. s1*0\pp s4. |
   % m. 32
-  s1*3/4 |
+  s2. |
   % m. 33
-  s1*3/8 \clef "treble" s1*0 \pp s1*3/8 |
+  s1*3/8 s1*0 \pp s1*3/8 |
   % m. 34
   s1*3/4 |
   % m. 35
-  \clef "bass" s1*3/4 |
+  s4. s1*0\pp s4. |
   % m. 36
   s1*3/4 |
   % m. 37
-  s1*3/8 \clef "treble" s1*0 \pp s1*3/8 |
+  s1*3/8 s1*0 \pp s1*3/8 |
   % m. 38
-  \clef "bass" s1*3/8 \clef "treble" s1*0 \pp s1*3/8 |
+  s1*3/8 s1*0 \pp s1*3/8 |
   % m. 39
   s1*3/4 |
   % m. 40
@@ -1802,15 +1802,15 @@ forlaneTimingOne = {
   % m. 47
   s1*3/4 |
   % m. 48
-  \clef "bass" s1*3/4 |
+  s4. s1*0\pp s4. |
   % m. 49
-  s1*3/4 |
+  s2. |
   % m. 50
-  s1*3/8 \clef "treble" s1*3/8 |
+  s1*3/8 s1*3/8 |
   % m. 51
   s1*3/4 |
   % m. 52
-  \clef "bass" s1*3/4 |
+  s4. s1*0\pp s4. |
   % m. 53
   s1*3/4 |
   % m. 54
@@ -1988,7 +1988,7 @@ forlaneTimingOne = {
   % m. 140
   s1*3/8 s1*0 \pp
   % m. 140 (second half)
-  \key g \major s1*0 \pp s1*3/8 |
+  \key g \major s4. |
   % m. 141
   s1*3/4 |
   % m. 142
@@ -2004,15 +2004,15 @@ forlaneTimingOne = {
   % m. 147
   s1*3/4 |
   % m. 148
-  s1*3/4 |
+  s1*0\pp s2. |
   % m. 149
   s1*3/4 |
   % m. 150
   s1*3/4 |
   % m. 151
-  s1*0 \< s1*3/8 s1*0 \! \> s1*3/8 s1*0 \! |
+  s1*0\< s4. s1*0\!\> s4. s1*0\! |
   % m. 152
-  s1*3/4 |
+  s1*0\pp s2. |
   % m. 153
   s1*3/4 |
   % m. 154
@@ -2028,9 +2028,9 @@ forlaneTimingOne = {
   % m. 159
   s1*3/4 |
   % m. 160
-  s1*3/4 |
+  s4. \ottava #1 s4. |
   % m. 161
-  \ottava #1 s1*1/8 \ottava #0 s1*1/4 s1*0 \pp s1*3/8 |
+  s8 \ottava #0 s4 s1*0\pp s4. |
   % m. 162
   s1*0 s1*3/4 |
 }
@@ -2093,25 +2093,25 @@ forlaneTimingTwo = {
   % m. 28
   s1*3/4 |
   % m. 29
-  s1*3/4 |
+  \clef bass s2. |
   % m. 30
   s1*3/4 |
   % m. 31
-  s1*3/8 \clef "treble" s1*3/8 |
+  s1*3/8 s1*3/8 |
   % m. 32
-  \clef "bass" s1*3/8 \clef "treble" s1*3/8 |
+  s2. |
   % m. 33
-  \clef "bass" s1*3/4 |
+  s2. |
   % m. 34
   s1*3/4 |
   % m. 35
-  s1*3/8 \clef "treble" s1*3/8 |
+  s1*3/8 s1*3/8 |
   % m. 36
-  \clef "bass" s1*3/4 |
+  s1*3/4 |
   % m. 37
   s1*3/4 |
   % m. 38
-  s1*1/4 \clef "treble" s1*1/2 |
+  s1*1/4 s1*1/2 |
   % m. 39
   s1*3/4 |
   % m. 40
@@ -2119,7 +2119,7 @@ forlaneTimingTwo = {
   % m. 41
   s1*3/4 |
   % m. 42
-  s1*1/4 \clef "bass" s1*1/2 |
+  s1*1/4 s1*1/2 |
   % m. 43
   s1*3/4 |
   % m. 44
@@ -2131,17 +2131,17 @@ forlaneTimingTwo = {
   % m. 47
   s1*3/4 |
   % m. 48
-  s1*3/8 \clef "treble" s1*3/8 |
+  s1*3/8 s1*3/8 |
   % m. 49
-  \clef "bass" s1*3/8 \clef "treble" s1*3/8 |
+  s2. |
   % m. 50
-  \clef "bass" s1*3/4 |
+  s2. |
   % m. 51
   s1*3/4 |
   % m. 52
-  s1*3/8 \clef "treble" s1*3/8 |
+  s1*3/8 s1*3/8 |
   % m. 53
-  \clef "bass" s1*3/4 |
+  s1*3/4 |
   % m. 54
   s1*3/4 |
   % m. 55
@@ -2317,7 +2317,7 @@ forlaneTimingTwo = {
   % m. 140
   s1*3/8
   % m. 140 (second half)
-  \clef "treble" \key g \major s1*0 \sustainOn s1*3/8 s1*0 \sustainOff |
+  \key g \major s4. |
   % m. 141
   s1*3/4 |
   % m. 142
@@ -2333,7 +2333,7 @@ forlaneTimingTwo = {
   % m. 147
   s1*3/4 |
   % m. 148
-  s1*3/8 \clef "bass" s1*3/8 |
+  s2. |
   % m. 149
   s1*3/4 |
   % m. 150

@@ -82,7 +82,7 @@
   }
   \bookpart {
     \score {
-      \new Staff << \forlaneGlobal { s2.*95 \pageBreak } { \compressMMRests \forlaneOboeMusic } >>
+      \new Staff << \forlaneGlobal { s2.*96 \pageBreak } { \compressMMRests \forlaneOboeMusic } >>
       \forlaneHeader
       \layout { }
     }
@@ -129,7 +129,7 @@
   }
   \bookpart {
     \score {
-      \new Staff << \forlaneGlobal { \compressMMRests \forlaneClarinetMusic } >>
+      \new Staff << \forlaneGlobal { s2.*113 \pageBreak } { \compressMMRests \forlaneClarinetMusic } >>
       \forlaneHeader
       \layout { }
     }
@@ -175,8 +175,14 @@
     }
   }
   \bookpart {
+    \paper {
+      page-count = #5
+      system-system-spacing.basic-distance = #13
+      system-system-spacing.minimum-distance = #10
+      system-system-spacing.padding = #2.5
+    }
     \score {
-      \forlaneKeyboard \forlaneGlobal
+      \forlaneKeyboard << \forlaneGlobal { s2.*139 \pageBreak } >>
       \forlaneHeader
       \layout { }
     }

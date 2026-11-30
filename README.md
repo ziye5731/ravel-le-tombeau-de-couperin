@@ -25,6 +25,6 @@ The movement files in `fl-ob-cl-piano-sol/` resolve to concert pitch. `suite.ily
 
 ## Sources
 
-The Prélude, Forlane, Rigaudon and Menuet follow Ravel's [Durand orchestral score](orchestra/IMSLP231725-SIBLEY1802.18420.c794-39087009320351score.pdf). The piano carries most of the omitted orchestral parts. The winds also take selected English horn, muted trumpet and string lines.
+The Prélude, Forlane, Rigaudon and Menuet follow Ravel's [Durand orchestral score](orchestra/IMSLP231725-SIBLEY1802.18420.c794-39087009320351score.pdf). The piano carries most of the omitted orchestral parts. The winds also take selected English horn, bassoon, muted trumpet and string lines.
 
 The [Durand piano edition](piano/IMSLP46605-PMLP04975-Ravel_Le_tombeau_de_couperin_Durand_9569_reissue.pdf) supplies the six-movement order and the music for the Fugue and Toccata.
